@@ -1,0 +1,52 @@
+{
+  "howTo": [
+    "每个知识点按「人话解读 → 对应攻略 → 专项训练 → 背记/精读」四步走，掌握度 ≥ 80% 视为通关。",
+    "掌握度来自你的真实记录：专项正确率、背记掌握数与精读检测，不做虚的估算。",
+    "标「学段专属」的知识点只在该学段计入，比如小初衔接的朗读与字词、初三的全卷限时。",
+    "先消灭「考频 5 星 + 掌握度最低」的知识点，再按本学段结构的分值权重分配时间。"
+  ],
+  "modules": [
+    { "id": "m-jichu", "name": "积累与运用", "en": "BASICS", "desc": "字音字形、词语成语、病句标点、文学文化常识。看起来琐碎，其实是全卷最稳的分。" },
+    { "id": "m-xiandai", "name": "现代文阅读", "en": "READING", "desc": "记叙文、说明文、议论文三大文体，初一主攻记叙，初二加说明，初三上议论文。" },
+    { "id": "m-wenyan", "name": "文言文阅读", "en": "CLASSICAL", "desc": "实词、虚词、断句、翻译、内容理解。先字字落实，再谈理解。" },
+    { "id": "m-gushi", "name": "古诗词与默写", "en": "POETRY", "desc": "意象、手法、炼字、情感，加上一字不差的默写。" },
+    { "id": "m-mingzhu", "name": "名著阅读", "en": "CLASSICS", "desc": "十二部必读名著的人物、情节、主题与读书方法，初中独有板块。" },
+    { "id": "m-xiezuo", "name": "写作", "en": "WRITING", "desc": "审题立意、细节描写、结构安排、语言升格。分值最大，也最需要练。" }
+  ],
+  "points": [
+    { "id": "jc-ziyin", "key": "jc-ziyin", "module": "m-jichu", "name": "字音字形", "plain": "多音字看词性，形近字看偏旁，错字只记那一个字。", "frequency": 5, "difficulty": 1, "sets": ["pb-ziyin"], "playbooks": ["pb-ziyin"], "stages": ["all"] },
+    { "id": "jc-chengyu", "key": "jc-chengyu", "module": "m-jichu", "name": "成语运用", "plain": "先想意思，再想褒贬，最后想“能不能用在人身上”。", "frequency": 5, "difficulty": 2, "sets": ["pb-ziyin"], "playbooks": ["pb-ziyin"], "stages": ["all"] },
+    { "id": "jc-bingju", "key": "jc-bingju", "module": "m-jichu", "name": "病句辨析与修改", "plain": "见标志词就查：通过…使、能否、大约…左右。", "frequency": 5, "difficulty": 2, "sets": ["pb-bingju"], "playbooks": ["pb-bingju"], "stages": ["all"] },
+    { "id": "jc-biaodian", "key": "jc-biaodian", "module": "m-jichu", "name": "标点符号", "plain": "引号管点号位置，顿号不跟“和”，分号前后要成句。", "frequency": 4, "difficulty": 2, "sets": ["pb-bingju"], "playbooks": ["pb-bingju"], "stages": ["all"] },
+    { "id": "jc-wenxue", "key": "jc-wenxue", "module": "m-jichu", "name": "文学常识", "plain": "作者、朝代、作品、并称，四件事一次记全。", "frequency": 4, "difficulty": 1, "sets": ["pb-ziyin"], "playbooks": ["pb-ziyin"], "stages": ["all"] },
+    { "id": "jc-changshi", "key": "jc-changshi", "module": "m-jichu", "name": "文化常识", "plain": "年龄、科举、称谓、纪年、节日——五类各记一组。", "frequency": 3, "difficulty": 2, "sets": ["pb-ziyin"], "playbooks": ["pb-ziyin"], "stages": ["all"] },
+    { "id": "jc-yuyan", "key": "jc-yuyan", "module": "m-jichu", "name": "语言的连贯与得体", "plain": "排序看首尾，补写看上下文，得体看对象与场合。", "frequency": 3, "difficulty": 2, "sets": ["pb-bingju"], "playbooks": ["pb-bingju"], "stages": ["all"] },
+    { "id": "jc-langdu", "key": "jc-langdu", "module": "m-jichu", "name": "朗读与停顿", "plain": "读顺了再谈理解；停顿看句式与虚词。", "frequency": 2, "difficulty": 1, "sets": ["pb-xiaochu"], "playbooks": ["pb-xiaochu-yuwen"], "stages": ["chu"] },
+    { "id": "xd-gaikuo", "key": "xd-gaikuo", "module": "m-xiandai", "name": "记叙文·概括事件", "plain": "谁 + 做了什么 + 结果，一句话说完。", "frequency": 5, "difficulty": 2, "sets": ["pb-jishi"], "playbooks": ["pb-jishi"], "stages": ["all"] },
+    { "id": "xd-renwu", "key": "xd-renwu", "module": "m-xiandai", "name": "记叙文·人物形象", "plain": "品质词 + 原文依据，成对写，别只贴标签。", "frequency": 5, "difficulty": 2, "sets": ["pb-jishi"], "playbooks": ["pb-jishi"], "stages": ["all"] },
+    { "id": "xd-shangxi", "key": "xd-shangxi", "module": "m-xiandai", "name": "记叙文·句子赏析", "plain": "手法 + 画面 + 情感，三步一句话。", "frequency": 5, "difficulty": 3, "sets": ["pb-jishi"], "playbooks": ["pb-jishi"], "stages": ["all"] },
+    { "id": "xd-biaoti", "key": "xd-biaoti", "module": "m-xiandai", "name": "记叙文·标题与结尾", "plain": "内容上管含义与主旨，结构上管线索与照应。", "frequency": 4, "difficulty": 3, "sets": ["pb-jishi"], "playbooks": ["pb-jishi"], "stages": ["all"] },
+    { "id": "xd-shuoming", "key": "xd-shuoming", "module": "m-xiandai", "name": "说明文四问", "plain": "对象、方法、顺序、语言，四问四答。", "frequency": 5, "difficulty": 2, "sets": ["pb-shuoming"], "playbooks": ["pb-shuoming"], "stages": ["g2", "g3"] },
+    { "id": "xd-yilun", "key": "xd-yilun", "module": "m-xiandai", "name": "议论文三要素", "plain": "先找一句能管全文的论点，再数论据与方法。", "frequency": 5, "difficulty": 3, "sets": ["pb-yilun"], "playbooks": ["pb-yilun"], "stages": ["g3"] },
+    { "id": "xd-siwei", "key": "xd-siwei", "module": "m-xiandai", "name": "开放探究与情境表达", "plain": "观点 + 理由 + 例子，缺一项就空。", "frequency": 4, "difficulty": 3, "sets": ["pb-yilun", "pb-jishi"], "playbooks": ["pb-yilun"], "stages": ["g3"] },
+    { "id": "wy-shici", "key": "wy-shici", "module": "m-wenyan", "name": "文言实词", "plain": "一义三例，重点标古今异义与通假。", "frequency": 5, "difficulty": 2, "sets": ["pb-wenyan"], "playbooks": ["pb-wenyan"], "stages": ["all"] },
+    { "id": "wy-xuci", "key": "wy-xuci", "module": "m-wenyan", "name": "文言虚词", "plain": "之、其、而、以、于、乃、则、焉，八个够用。", "frequency": 5, "difficulty": 3, "sets": ["pb-wenyan"], "playbooks": ["pb-wenyan"], "stages": ["all"] },
+    { "id": "wy-fanyi", "key": "wy-fanyi", "module": "m-wenyan", "name": "句子翻译", "plain": "留换补调删，字字落实再润色。", "frequency": 5, "difficulty": 3, "sets": ["pb-wenyan"], "playbooks": ["pb-wenyan"], "stages": ["all"] },
+    { "id": "wy-duanju", "key": "wy-duanju", "module": "m-wenyan", "name": "断句", "plain": "看虚词、看句式、看主谓、看情节。", "frequency": 3, "difficulty": 3, "sets": ["pb-wenyan"], "playbooks": ["pb-wenyan"], "stages": ["g2", "g3"] },
+    { "id": "wy-neirong", "key": "wy-neirong", "module": "m-wenyan", "name": "内容理解与比较", "plain": "先各自概括，再找共同点，别一锅煮。", "frequency": 4, "difficulty": 3, "sets": ["pb-wenyan"], "playbooks": ["pb-wenyan"], "stages": ["all"] },
+    { "id": "gs-moju", "key": "gs-moju", "module": "m-gushi", "name": "名句默写", "plain": "情境定位 + 逐字核对，错一字全丢。", "frequency": 5, "difficulty": 1, "sets": ["pb-moju"], "playbooks": ["pb-moju"], "stages": ["all"] },
+    { "id": "gs-yixiang", "key": "gs-yixiang", "module": "m-gushi", "name": "意象与画面", "plain": "先翻译成镜头，再说氛围，最后说情感。", "frequency": 4, "difficulty": 2, "sets": ["pb-gushi"], "playbooks": ["pb-gushi"], "stages": ["all"] },
+    { "id": "gs-shoufa", "key": "gs-shoufa", "module": "m-gushi", "name": "手法与炼字", "plain": "字义 + 画面 + 手法 + 情感，四步答完。", "frequency": 5, "difficulty": 3, "sets": ["pb-gushi"], "playbooks": ["pb-gushi"], "stages": ["all"] },
+    { "id": "gs-qinggan", "key": "gs-qinggan", "module": "m-gushi", "name": "情感把握", "plain": "看题材、抓关键词，用“通过…表达…”的句式。", "frequency": 4, "difficulty": 2, "sets": ["pb-gushi"], "playbooks": ["pb-gushi"], "stages": ["all"] },
+    { "id": "mz-renwu", "key": "mz-renwu", "module": "m-mingzhu", "name": "名著人物与情节", "plain": "一人物、一情节、两性格，做成卡片。", "frequency": 5, "difficulty": 2, "sets": ["pb-mingzhu"], "playbooks": ["pb-mingzhu"], "stages": ["all"] },
+    { "id": "mz-zhuti", "key": "mz-zhuti", "module": "m-mingzhu", "name": "名著主题与读书方法", "plain": "一句话主旨，加一种真实的读书方法。", "frequency": 4, "difficulty": 3, "sets": ["pb-mingzhu"], "playbooks": ["pb-mingzhu"], "stages": ["all"] },
+    { "id": "xz-shenti", "key": "xz-shenti", "module": "m-xiezuo", "name": "审题立意", "plain": "圈每个词，问它限定了什么；切口越小越好写。", "frequency": 5, "difficulty": 2, "sets": ["pb-xiezuo"], "playbooks": ["pb-zuowen-shenge"], "stages": ["all"] },
+    { "id": "xz-xijie", "key": "xz-xijie", "module": "m-xiezuo", "name": "细节描写", "plain": "把“他很感动”换成一个动作。", "frequency": 5, "difficulty": 2, "sets": ["pb-xiezuo"], "playbooks": ["pb-zuowen-shenge"], "stages": ["all"] },
+    { "id": "xz-jiegou", "key": "xz-jiegou", "module": "m-xiezuo", "name": "结构与结尾", "plain": "一线到底，结尾回扣标题，不喊口号。", "frequency": 4, "difficulty": 3, "sets": ["pb-xiezuo"], "playbooks": ["pb-zuowen-shenge"], "stages": ["all"] },
+    { "id": "xz-yuyan", "key": "xz-yuyan", "module": "m-xiezuo", "name": "语言升格", "plain": "删空话、加动作、留一句能被记住的话。", "frequency": 4, "difficulty": 3, "sets": ["pb-xiezuo"], "playbooks": ["pb-zuowen-shenge"], "stages": ["all"] },
+    { "id": "g3-quanjuan", "key": "g3-quanjuan", "module": "m-xiezuo", "name": "全卷限时与答题节奏", "plain": "写在草稿纸右上角的分配表，比多做一套题有用。", "frequency": 5, "difficulty": 3, "sets": ["pb-g3"], "playbooks": ["pb-g3-yuwen"], "stages": ["g3"] },
+    { "id": "g3-cuoti", "key": "g3-cuoti", "module": "m-xiezuo", "name": "错题回炉", "plain": "错在哪、为什么、下次怎么防，三问写完才算改完。", "frequency": 5, "difficulty": 2, "sets": ["pb-g3"], "playbooks": ["pb-g3-yuwen"], "stages": ["g3"] },
+    { "id": "g2-shuoming", "key": "g2-shuoming", "module": "m-xiandai", "name": "说明文语言准确性", "plain": "表态—释义—假设删去—落回准确。", "frequency": 5, "difficulty": 2, "sets": ["pb-g2", "pb-shuoming"], "playbooks": ["pb-g2-yuwen"], "stages": ["g2"] },
+    { "id": "g1-biji", "key": "g1-biji", "module": "m-jichu", "name": "圈点批注与笔记", "plain": "不动笔墨不读书：圈动词、圈转折、写一句旁批。", "frequency": 3, "difficulty": 2, "sets": ["pb-g1"], "playbooks": ["pb-g1-yuwen"], "stages": ["g1"] }
+  ]
+}
