@@ -6,6 +6,7 @@
 - 定位：单机运行、本地多用户、数据留在本机
 - 服务端口：`8794`（前端开发端口 `5181`）
 - 内容量：背记卡 150 张 / 每日精读 8 篇 / 题型攻略 14 个 / 题库 49 道（15 个题组）/ 知识点 34 个 / 必背篇目 110 篇 / 作文题 5 道 + 标杆范文 3 篇 / 飞花令 44 句 / 学习方法 9 个 / 心态卡 8 张 / 番茄钟与陪学宠物「小墨」（4 形态）
+- 源码与发布：GitHub <https://github.com/cctvcntv/zhongkao-bainian-nixi-chinese> · Gitee <https://gitee.com/my2021eof/zhongkao-bainian-nixi-chinese>；v1.0.0 发布页附便携运行版 `BainianNixi-Zhongkao-Chinese-v1.0.0-Portable.zip`、`INSTALL.md` 与 `SHA256SUMS.txt`
 
 > 说明：范文为**原创标杆文**，用于示范结构与细节，不是考场满分作文；必背篇目以统编教材课内古诗文为主，各地中考默写范围以当地考试院公布为准。
 
