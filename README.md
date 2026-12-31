@@ -7,6 +7,7 @@
 - 服务端口：`8794`（前端开发端口 `5181`）
 - 内容量：背记卡 150 张 / 每日精读 8 篇 / 题型攻略 14 个 / 题库 49 道（15 个题组）/ 知识点 34 个 / 必背篇目 110 篇 / 作文题 5 道 + 标杆范文 3 篇 / 飞花令 44 句 / 学习方法 9 个 / 心态卡 8 张 / 番茄钟与陪学宠物「小墨」（4 形态）
 - 源码与发布：GitHub <https://github.com/cctvcntv/zhongkao-bainian-nixi-chinese> · Gitee <https://gitee.com/my2021eof/zhongkao-bainian-nixi-chinese>；v1.0.0 发布页附便携运行版 `BainianNixi-Zhongkao-Chinese-v1.0.0-Portable.zip`、`INSTALL.md` 与 `SHA256SUMS.txt`
+- 技术文档（接手开发请先读）：[docs/TECHNICAL.md](docs/TECHNICAL.md) —— 架构与目录、数据库表、学习引擎算法、全部 API、内容 JSON 规范、前端页面/组件/样式、测试与发布流程、二次开发 How-to、技术债与迁移指南
 
 > 说明：范文为**原创标杆文**，用于示范结构与细节，不是考场满分作文；必背篇目以统编教材课内古诗文为主，各地中考默写范围以当地考试院公布为准。
 
@@ -47,6 +48,7 @@ npm run dev        # 服务端 8794 + Vite 5181，/api 自动代理
 
 ```
 百日逆袭（语文）/
+├─ docs/TECHNICAL.md         # 详细技术文档（架构 / 数据库 / 接口 / 内容规范 / 开发与发布 / 迁移）
 ├─ data/                     # 内容资产（纯 JSON，改内容不需要动代码）
 │  ├─ recite-*.json          # 背记卡：必背古诗文 / 文言实词 / 虚词 / 文学常识 / 文化常识
 │  │                         #         / 名著阅读 / 易错成语 / 字音字形 / 语病标点 / 作文素材
