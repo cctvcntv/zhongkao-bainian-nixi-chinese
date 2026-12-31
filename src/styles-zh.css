@@ -614,11 +614,13 @@ body {
 /* ==========================================================================
    可爱番茄钟 · 陪学宠物「小墨」
    ========================================================================== */
-.sidebar-pet { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 14px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .09); margin-bottom: 9px; color: #fff8ec; transition: background .15s, transform .15s; }
-.sidebar-pet:hover { background: rgba(255, 255, 255, .11); transform: translateY(-1px); }
-.sidebar-pet .pet-svg { flex: none; }
-.sidebar-pet b { display: block; font-size: 12.2px; font-weight: 700; color: #fff3e2; line-height: 1.35; }
-.sidebar-pet span { display: block; font-size: 10.6px; color: rgba(255, 240, 225, .58); margin-top: 1px; }
+/* 首页右下角悬浮陪学宠物（参考英语学科 PetDock） */
+.pet-fab { position: fixed; right: 22px; bottom: 24px; z-index: 65; width: 64px; height: 64px; padding: 0; border-radius: 50%; border: 2.5px solid #fff; background: radial-gradient(circle at 34% 26%, #fffaf0, #ffe4be 58%, #ffd09a); box-shadow: 0 14px 30px -12px rgba(170, 90, 40, .6), 0 4px 12px rgba(0, 0, 0, .08); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: transform .18s ease, box-shadow .18s ease; font-family: inherit; }
+.pet-fab:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 18px 34px -12px rgba(170, 90, 40, .65), 0 6px 14px rgba(0, 0, 0, .1); }
+.pet-fab:active { transform: scale(.96); }
+.pet-fab .pet-svg { margin-top: -2px; }
+.pet-fab-dot { position: absolute; right: 2px; bottom: 3px; width: 13px; height: 13px; border-radius: 50%; background: #2f9e6b; border: 2.5px solid #fff; box-shadow: 0 2px 5px rgba(0, 0, 0, .18); }
+.pet-fab-time { position: absolute; bottom: -11px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #ff7a4d, #ff4f2e); color: #fff; font-size: 11.5px; font-weight: 700; padding: 2px 9px; border-radius: 99px; box-shadow: 0 5px 12px -4px rgba(255, 79, 46, .7); white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 /* ---------- 专注舞台 ---------- */
 .focus-stage { position: relative; overflow: hidden; border-radius: 26px; padding: 24px 26px 22px; background: linear-gradient(155deg, #fffaf0 0%, #ffeedd 44%, #e6f5ee 100%); border: 1px solid #f5dbc8; box-shadow: 0 26px 54px -38px rgba(197, 61, 47, .45); }
@@ -713,6 +715,9 @@ body {
   .focus-stage-inner { grid-template-columns: 1fr; gap: 6px; }
   .focus-pet-col { order: 2; padding-bottom: 4px; }
   .focus-below { grid-template-columns: 1fr; }
+  .pet-fab { right: 14px; bottom: calc(78px + env(safe-area-inset-bottom)); width: 56px; height: 56px; }
+  .pet-fab .pet-svg { width: 42px; height: 42px; }
+  .pet-fab-time { font-size: 10.5px; padding: 1px 7px; bottom: -10px; }
 }
 @media (max-width: 620px) {
   .focus-stage { padding: 18px 14px 20px; border-radius: 22px; }

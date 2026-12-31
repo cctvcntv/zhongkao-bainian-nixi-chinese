@@ -40,6 +40,13 @@ function client() {
   };
 }
 
+// 接口出于防泄题目的不返回选择/默写题的答案，判分测试从本地题库取标准答案（避免依赖当天轮换到的题型）
+const answerKey = new Map();
+for (const f of fs.readdirSync(path.join(root, 'data')).filter((x) => x.startsWith('practice') && x.endsWith('.json'))) {
+  const j = JSON.parse(fs.readFileSync(path.join(root, 'data', f), 'utf8'));
+  for (const q of j.questions || []) answerKey.set(q.id, q);
+}
+
 try {
   const health = await waitUp();
   console.log('\n【内容资产】');
@@ -99,13 +106,14 @@ try {
   expect('每日一练取到 6 题', qs.length === 6, `当前 ${qs.length}`);
   const answers = {};
   for (const q of qs) {
-    if (q.type === 'choice') answers[q.id] = { choice: q.answer };
-    else if (q.type === 'fill') answers[q.id] = { text: q.answerText };
-    else answers[q.id] = { self: true, text: q.answerText };
+    const k = answerKey.get(q.id) || {};
+    if (q.type === 'choice') answers[q.id] = { choice: k.answer };
+    else if (q.type === 'fill') answers[q.id] = { text: k.answerText };
+    else answers[q.id] = { self: true, text: k.answerText };
   }
   const sub = await api('/api/practice/sets/set-daily/submit', { method: 'POST', body: JSON.stringify({ answers, questionIds: qs.map((q) => q.id), durationMs: 90000 }) });
   expect('提交判分成功', sub.status === 200 && typeof sub.body.score === 'number');
-  expect('答对可得分', sub.body.score > 0, `得分 ${sub.body.score}/${sub.body.total}`);
+  expect('按题库答案作答可拿满分', sub.body.score === qs.length, `得分 ${sub.body.score}/${sub.body.total}`);
 
   console.log('\n【精读 / 作文 / 攻略 / 地图】');
   expect('精读列表可用', (await api('/api/readings')).body.readings.length >= 6);

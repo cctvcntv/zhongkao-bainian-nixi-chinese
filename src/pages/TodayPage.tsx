@@ -5,7 +5,6 @@ import { ArrowRight, BookOpen, CheckCircle2, Clock3, Flame, RotateCcw, Sparkles,
 import { apiGet, greeting, todayLabel } from '../api';
 import { Loading, Ring, Bar as MiniBar } from '../components/ui';
 import ReciteArt from '../components/ReciteArt';
-import FocusPet from '../components/FocusPet';
 
 const RING_ICONS: Record<string, any> = { review: RotateCcw, new: Sparkles, reading: BookOpen, practice: ClipboardCheck };
 const KIND_NAME: Record<string, string> = { mingju: '必背古诗文', shici: '文言实词', xuci: '文言虚词', wenxue: '文学常识', changshi: '文化常识', mingzhu: '名著阅读', chengyu: '易错成语', ziyin: '字音字形', yuyong: '语病标点', sucai: '作文素材' };
@@ -124,7 +123,7 @@ export default function TodayPage() {
           <span><b>学习方法 · 9 个可照做的动作</b><span>三遍朗读 / 图景背记 / 圈点批注 / 错题三问</span></span>
         </button>
         <button className="mini-link" onClick={() => nav('/focus')}>
-          <FocusPet stageIndex={today.focus?.pet?.stageIndex ?? 0} size={30} mood="idle" />
+          <Clock3 size={18} color="var(--teal)" />
           <span><b>专注自习室 · 番茄钟 {today.focus?.todayMinutes || 0} 分钟</b><span>25 分钟一段，小墨陪你攒经验</span></span>
         </button>
         <button className="mini-link" onClick={() => nav('/mind')}>

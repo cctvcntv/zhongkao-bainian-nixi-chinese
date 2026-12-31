@@ -141,13 +141,6 @@ function Layout({ children }: { children: React.ReactNode }) {
           ))}
         </nav>
         <div className="sidebar-foot">
-          <NavLink to="/focus" className="sidebar-pet" title="打开专注自习室">
-            <FocusPet stageIndex={summary?.petStageIndex ?? 0} size={36} mood="idle" />
-            <div className="grow">
-              <b>{summary?.petStage || '小墨（幼崽）'}</b>
-              <span>今日专注 {summary?.todayFocus ?? 0} 分钟 · 去陪它</span>
-            </div>
-          </NavLink>
           <div className="count-card">
             <div className="cc-label">距 {summary?.examDate ? summary.examDate.slice(0, 4) : '2027'} 年中考</div>
             <div className="cc-num">{summary ? summary.daysLeft : '—'}<small>天</small></div>
@@ -179,6 +172,19 @@ function Layout({ children }: { children: React.ReactNode }) {
           </NavLink>
         ))}
       </nav>
+
+      {location.pathname !== '/focus' && (
+        <NavLink
+          to="/focus"
+          className="pet-fab"
+          aria-label="打开专注自习室与陪学宠物小墨"
+          title={`${summary?.petStage || '小墨（幼崽）'} · 今日专注 ${summary?.todayFocus ?? 0} 分钟`}
+        >
+          <FocusPet stageIndex={summary?.petStageIndex ?? 0} size={46} mood="idle" />
+          <span className="pet-fab-dot" />
+          {(summary?.todayFocus ?? 0) > 0 && <span className="pet-fab-time">今日 {summary?.todayFocus} 分钟</span>}
+        </NavLink>
+      )}
     </div>
   );
 }
